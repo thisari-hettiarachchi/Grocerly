@@ -1,5 +1,5 @@
 <?php
-    $db_name = 'mysql:host=localhost;dbname=ZestyZone';
+    $db_name = 'mysql:host=localhost;dbname=Grocerly';
     $user_name = 'root';
     $user_password = '';
 
