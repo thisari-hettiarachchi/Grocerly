@@ -271,11 +271,21 @@ Suggestions, feedback, and contributions are always welcome!
 
 Feel free to open an issue or submit a pull request to improve Grocerly.
 
-## 📄 License
+🤝 Contributing
 
-No license file is currently included in this repository. Add a `LICENSE` file if you intend to distribute the project under a specific open-source license.
+Contributions, suggestions, and improvements are welcome!
 
----
+Fork the repository.
+
+Create a feature branch.
+
+Implement your changes.
+
+Commit and push your changes.
+
+Open a Pull Request.
+
+⭐ If you find Melody Masters interesting, consider giving the repository a star!
 
 <div align="center">
 
